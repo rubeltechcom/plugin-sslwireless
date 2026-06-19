@@ -84,6 +84,10 @@ function sslwireless_settings() {
         $sid = _post('sslwireless_sid');
         $status = _post('sslwireless_status');
         
+        if (empty($api_token) || empty($sid)) {
+            r2(U . 'plugin/sslwireless_settings', 'e', 'API Token and Sender ID cannot be empty.');
+        }
+        
         // Save to tbl_appconfig
         $configs = [
             'sslwireless_api_token' => $api_token,
