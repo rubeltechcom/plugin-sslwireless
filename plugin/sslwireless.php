@@ -6,7 +6,7 @@
  */
 
 // Register the plugin menu in Settings
-register_menu('SSL Wireless', true, 'sslwireless_settings', 'AFTER_SETTINGS', 'ion-ios-chatbubbles', '', '', ['SuperAdmin', 'Admin']);
+register_menu('SSL Wireless', true, 'sslwireless_settings', 'AFTER_SETTINGS', 'fa fa-comments', '', '', ['SuperAdmin', 'Admin']);
 
 // Hook into the send_sms event
 register_hook('send_sms', 'sslwireless_send_sms');
@@ -72,6 +72,11 @@ function sslwireless_settings() {
     
     // Make sure access is restricted to Admins
     _admin();
+    
+    $admin = Admin::_info();
+    $ui->assign('_admin', $admin);
+    
+    $ui->assign('_system_menu', 'sslwireless_settings');
     
     // Handle form submission
     if (isset($_POST['save_settings'])) {
