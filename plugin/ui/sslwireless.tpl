@@ -19,7 +19,7 @@
                     <div class="form-group">
                         <label class="col-md-2 control-label">{Lang::T('API Token')}</label>
                         <div class="col-md-6">
-                            <input type="text" class="form-control" id="sslwireless_api_token" name="sslwireless_api_token" value="{$sslwireless_api_token}">
+                            <input type="text" class="form-control" id="sslwireless_api_token" name="sslwireless_api_token" value="{$sslwireless_api_token}" required>
                         </div>
                         <p class="help-block col-md-4">{Lang::T('Your ISMS Plus API token')}</p>
                     </div>
@@ -27,7 +27,7 @@
                     <div class="form-group">
                         <label class="col-md-2 control-label">{Lang::T('Sender ID (SID)')}</label>
                         <div class="col-md-6">
-                            <input type="text" class="form-control" id="sslwireless_sid" name="sslwireless_sid" value="{$sslwireless_sid}">
+                            <input type="text" class="form-control" id="sslwireless_sid" name="sslwireless_sid" value="{$sslwireless_sid}" required>
                         </div>
                         <p class="help-block col-md-4">{Lang::T('Your registered Sender ID')}</p>
                     </div>
